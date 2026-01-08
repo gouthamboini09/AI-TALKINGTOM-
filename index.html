@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Talking Tom</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <h1>AI Talking Tom</h1>
+        
+        <div class="language-selector">
+            <label for="language">Select Language:</label>
+            <select id="language">
+                <option value="en-US">English</option>
+                <option value="hi-IN">Hindi</option>
+                <option value="te-IN">Telugu</option>
+            </select>
+        </div>
+
+        <div class="tom-character">
+            <img id="tom-default" src="tom.jpg" alt="Talking Tom Default">
+            <img id="tom-speaking" src="https://i.ibb.co/fQj935v/talking-tom-speaking.png" alt="Talking Tom Speaking" style="display: none;">
+        </div>
+
+        <button id="record-btn" class="button">Start Conversation</button>
+        
+        <p id="status-text" class="status-message">Click "Start Conversation" to begin.</p>
+        <p id="user-text" class="user-message"></p>
+        <p id="tom-text" class="tom-message"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
